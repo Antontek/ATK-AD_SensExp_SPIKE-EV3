@@ -1,4 +1,4 @@
-# ATK A/D Sensor Expander for SPIKE/EV3
+# ATK A/D Sensor Expander for SPIKE™/EV3
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/a9f351d6-0000-488c-a9f1-5365446f67bd" />
 
 **Four-Channel Analog Sensor Expansion Module — Technical Data Manual**
