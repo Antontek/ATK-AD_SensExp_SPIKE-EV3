@@ -24,6 +24,7 @@ The ATK A/D Sensor Expander provides four analog inputs (IO1–IO4), converting 
 | Input Channels | 4 (IO1–IO4) |
 | Resolution / Value Range | 8 bit / 0–255 |
 | Input Voltage Range | 0 V – VDD (SPIKE 3.3 V; EV3 5 V) |
+| Current | Approx. 100mA |
 | Default Digital Threshold | 128 (approx. VDD / 2) |
 | Device Type ID / Signature | 61 / `0x414E` (`"AN"`) |
 | Data Modes | Mode 9: `IO1–IO4`; Mode 8: `FW, STATUS, 0, SIGNATURE` |
