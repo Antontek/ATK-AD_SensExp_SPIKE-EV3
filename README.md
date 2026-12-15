@@ -41,7 +41,7 @@ The ATK A/D Sensor Expander provides four analog inputs (IO1–IO4), converting 
 
 ---
 
-## Part 1　Pybricks
+# Part 1　Pybricks
 
 ## 4. Usage
 
@@ -142,7 +142,7 @@ The port must be specified manually. `PUPDevice` must be created before `run_tas
 
 ---
 
-## Part 2　SPIKE App 3
+# Part 2　SPIKE App 3
 
 ## 9. Data Mapping
 
@@ -161,14 +161,8 @@ The "Raw Color" block requires adding the **More Sensors** extension first. The 
 
 **Word Blocks** (`ATK_ADExp_SpikeApp_Block.llsp3`)
 
-```
-When program starts
-Forever
-    Set IO_1 to [A Color]
-    Set IO_2 to [A Reflected Light]
-    Set IO_3 to [Round Down ([A Raw Red Value] ÷ 256)]
-    Set IO_4 to [Remainder of ([A Raw Red Value] ÷ 256)]
-```
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/c645edbc-33f2-4a3b-a723-0218b6d413ee" />
+
 
 **Python** (`ATK_ADExp_SpikeApp_Python.llsp3`)
 
